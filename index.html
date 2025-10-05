@@ -1,0 +1,424 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pratyush Ghosh - Full Stack Developer</title>
+    <meta name="description"
+        content="Full Stack Developer passionate about creating exceptional digital experiences through innovative web applications and user-centered design.">
+
+    <!-- GSAP -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollToPlugin.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/TextPlugin.min.js"></script>
+
+    
+    <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.js"></script>
+
+    
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    
+    <div id="starField" class="star-field"></div>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <div class="nav-brand">
+                <span class="brand-text">Pratyush Ghosh</span>
+            </div>
+
+            <div class="nav-menu" id="navMenu">
+                <a href="#home" class="nav-link">Home</a>
+                <a href="#about" class="nav-link">About</a>
+                <a href="#projects" class="nav-link">Projects</a>
+                <a href="#contact" class="nav-link">Contact</a>
+            </div>
+
+            <div class="nav-actions">
+                <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">
+                    <i data-lucide="sun" class="theme-icon sun-icon"></i>
+                    <i data-lucide="moon" class="theme-icon moon-icon"></i>
+                </button>
+
+                <button class="mobile-menu-toggle" id="mobileMenuToggle" aria-label="Toggle menu">
+                    <i data-lucide="menu" class="menu-icon"></i>
+                    <i data-lucide="x" class="close-icon"></i>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-bg"></div>
+        <div class="hero-pattern">
+            <div class="hero-blob hero-blob-1"></div>
+            <div class="hero-blob hero-blob-2"></div>
+        </div>
+
+        <div class="hero-container">
+            <div class="hero-content">
+                <div class="hero-name">
+                    <h1 id="heroName">PRATYUSH GHOSH</h1>
+                </div>
+
+                <div class="hero-tagline">
+                    <h2 id="heroTagline">Full Stack Developer</h2>
+                </div>
+
+                <div class="hero-description">
+                    <p>Passionate about creating exceptional digital experiences through innovative web applications and
+                        user-centered design.</p>
+                </div>
+
+                <div class="hero-social">
+                    <a href="#" class="social-icon" aria-label="GitHub">
+                        <i data-lucide="github"></i>
+                    </a>
+                    <a href="#" class="social-icon" aria-label="LinkedIn">
+                        <i data-lucide="linkedin"></i>
+                    </a>
+                    <a href="#contact" class="social-icon" aria-label="Email">
+                        <i data-lucide="mail"></i>
+                    </a>
+                </div>
+
+                <div class="hero-cta">
+                    <button class="cta-button" id="viewWorkBtn">
+                        <span>View My Work</span>
+                        <i data-lucide="arrow-down"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <div class="scroll-indicator">
+            <div class="scroll-mouse">
+                <div class="scroll-wheel"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="section-container">
+            <div class="section-header" data-animate>
+                <h2>About Me</h2>
+                <div class="section-divider"></div>
+            </div>
+
+            <div class="about-content">
+                <div class="about-image" data-animate="left">
+                    <div class="image-wrapper">
+                        <img src="image.webp"
+                            alt="Pratyush Ghosh" class="profile-image">
+                        <div class="image-border"></div>
+                    </div>
+                </div>
+
+                <div class="about-bio" data-animate="right">
+                    <h3>Hello! I'm Pratyush Ghosh</h3>
+                    <div class="bio-text">
+                        <p>I'm a passionate full-stack developer creating digital
+                            solutions that make a difference. My journey in tech started with a curiosity about how
+                            things work and evolved into a love for building exceptional user experiences.</p>
+
+                        <p>I specialize in modern web technologies and enjoy working on projects that challenge me to
+                            learn and grow. When I'm not coding, you can find me exploring new technologies,
+                            contributing to hackathons, or trying new technologies.</p>
+
+                        <p>My goal is to create applications that are not only functional but also beautiful,
+                            accessible, and performant. I believe in the power of technology to solve real-world
+                            problems and improve people's lives.</p>
+                    </div>
+
+                    <div class="bio-badges">
+                        <span class="badge">Fresher</span>
+                        <span class="badge">3+ Projects Completed</span>
+                        <span class="badge">Always Learning</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="skills-section" data-animate="up">
+                <h3>Skills & Expertise</h3>
+                <div class="skills-grid">
+                    <div class="skill-card" data-animate="skill">
+                        <div class="skill-icon">
+                            <i data-lucide="code"></i>
+                        </div>
+                        <h4>Frontend Development</h4>
+                        <p>JavaScript, React</p>
+                    </div>
+
+                    <div class="skill-card" data-animate="skill">
+                        <div class="skill-icon">
+                            <i data-lucide="database"></i>
+                        </div>
+                        <h4>Backend Development</h4>
+                        <p>Node.js, Python</p>
+                    </div>
+
+                    <div class="skill-card" data-animate="skill">
+                        <div class="skill-icon">
+                            <i data-lucide="palette"></i>
+                        </div>
+                        <h4>UI/UX Design</h4>
+                        <p>Figma</p>
+                    </div>
+
+                    <div class="skill-card" data-animate="skill">
+                        <div class="skill-icon">
+                            <i data-lucide="smartphone"></i>
+                        </div>
+                        <h4>Mobile Development</h4>
+                        <p>React Native, Flutter</p>
+                    </div>
+
+                    <div class="skill-card" data-animate="skill">
+                        <div class="skill-icon">
+                            <i data-lucide="globe"></i>
+                        </div>
+                        <h4>Web Technologies</h4>
+                        <p>HTML5, CSS3, JavaScript</p>
+                    </div>
+
+                    <div class="skill-card" data-animate="skill">
+                        <div class="skill-icon">
+                            <i data-lucide="zap"></i>
+                        </div>
+                        <h4>Performance</h4>
+                        <p>Optimization, SEO</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects">
+        <div class="section-container">
+            <div class="section-header" data-animate>
+                <h2>Featured Projects</h2>
+                <div class="section-divider"></div>
+                <p class="section-description">Here are some of my recent projects that showcase my skills and passion
+                    for creating exceptional digital experiences.</p>
+            </div>
+
+            <div class="projects-grid">
+                <div class="project-card" data-animate="left">
+                    <div class="project-image">
+                        <img src="Ai_health_chatbot.jpeg"
+                            alt="E-Commerce Platform">
+                        <div class="project-overlay">
+                            <a href="https://github.com/Gitghosh/Ai_health_Chatbot" class="project-link">
+                                <i data-lucide="github"></i>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <span class="project-featured">Featured Project</span>
+                        <h3>Ai Health Chatbot</h3>
+                        <p>This Health Chatbot is designed specifically for rural and underserved areas, 
+                            including MedGemma and Retrieval-Augmented Generation (RAG), to deliver accurate, verified, and conversational healthcare assistance in local languages.
+                            Users can describe their symptoms naturally, and the system provides preventive suggestions, 
+                            and WHO-verified health guidance — all directly accessible via WhatsApp. </p>
+                        <div class="project-tech">
+                            <span class="tech-tag">React</span>
+                            <span class="tech-tag">FastAPI</span>
+                            <span class="tech-tag">PostgreSQL</span>
+                            <span class="tech-tag">Ngrok</span>
+                            <span class="tech-tag">Google Colab</span>
+                            <span class="tech-tag">Medgemma</span>
+                            <span class="tech-tag">Twilio</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="https://github.com/Gitghosh/Ai_health_Chatbot" class="project-btn primary">
+                                <i data-lucide="github"></i>
+                                <span>Code</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card reverse" data-animate="right">
+                    <div class="project-image">
+                        <img src="Codereviewer.png"
+                            alt="Task Management App">
+                        <div class="project-overlay">
+                            <a href="https://github.com/Gitghosh/Code-revierwer" class="project-link">
+                                <i data-lucide="github"></i>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <h3>Ai Powered code reviewer</h3>
+                        <p>An AI-powered Code Reviewer built with Node.js, Express, and React, integrated with the Google Gemini API to analyze and review code intelligently. It provides real-time feedback on syntax, optimization, and best practices, helping developers improve code quality, 
+                            readability, and performance through an interactive and responsive web interface.</p>
+                        <div class="project-tech">
+                            <span class="tech-tag">React.js</span>
+                            <span class="tech-tag">Express</span>
+                            <span class="tech-tag">Node.js</span>
+                            <span class="tech-tag">Tailwind CSS</span>
+                            <span class="tech-tag">Google Gemini API</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="https://github.com/Gitghosh/Code-revierwer" class="project-btn primary">
+                                <i data-lucide="github"></i>
+                                <span>Code</span>
+                            </a>
+                        </div>
+
+                    </div>
+                </div>
+
+                <div class="project-card" data-animate="left">
+                    <div class="project-image">
+                        <img src="Fullstackauth.png"
+                            alt="Mobile Banking App">
+                        <div class="project-overlay">
+                            <a href="https://github.com/Gitghosh/Fullstack_auth" class="project-link">
+                                <i data-lucide="github"></i>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <span class="project-featured"></span>
+                        <h3>FullStack Authentication System</h3>
+                        <p>A Fullstack Authentication System built with Next.js and TypeScript, featuring secure login, signup, and a forgot password flow. Users can request a reset link via email, receive a token-based verification,
+                           and securely update their password after encryption.
+                           Implements JWT authentication, bcrypt hashing, and API route validation for complete security.</p>
+                        <div class="project-tech">
+                            <span class="tech-tag">Next.js</span>
+                            <span class="tech-tag">TypeScript</span>
+                            <span class="tech-tag">JavaScript</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="https://github.com/Gitghosh/Fullstack_auth" class="project-btn primary">
+                                <i data-lucide="github"></i>
+                                <span>Code</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="view-more" data-animate="up">
+                <button class="view-more-btn">
+                    <span>View All Projects</span>
+                    <a href="https://github.com/Gitghosh?tab=repositories" class="project-link">
+                    <i data-lucide="arrow-right"></i>
+                    </a>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="section-container">
+            <div class="section-header" data-animate>
+                <h2>Get In Touch</h2>
+                <div class="section-divider"></div>
+                <p class="section-description">Have a project in mind? Let's discuss how we can work together to bring
+                    your ideas to life.</p>
+            </div>
+
+            <div class="contact-content">
+                <div class="contact-info" data-animate="left">
+                    <div class="contact-intro">
+                        <h3>Let's Connect</h3>
+                        <p>I'm always open to discussing new opportunities, creative projects, or just having a friendly
+                            conversation about technology and design. Feel free to reach out through any of the channels
+                            below.</p>
+                    </div>
+                    <div class="contact-items">
+                        <a href="tel:+15551234567" class="contact-item">
+                            <div class="contact-icon">
+                                <i data-lucide="phone"></i>
+                            </div>
+                            <div class="contact-details">
+                                <span class="contact-label">Phone</span>
+                                <span class="contact-value">+91 8017716215</span>
+                            </div>
+                        </a>
+
+                        <a href="mailto:alex@example.com" class="contact-item">
+                            <div class="contact-icon">
+                                <i data-lucide="mail"></i>
+                            </div>
+                            <div class="contact-details">
+                                <span class="contact-label">Email</span>
+                                <span class="contact-value">pratyushghosh1007@gmail.com</span>
+                            </div>
+                        </a>
+
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i data-lucide="map-pin"></i>
+                            </div>
+                            <div class="contact-details">
+                                <span class="contact-label">Location</span>
+                                <span class="contact-value">West Bengal, India</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="social-links">
+                        <h4>Follow Me</h4>
+                        <div class="social-icons">
+                            <a href="https://github.com/Gitghosh" class="social-link">
+                                <i data-lucide="github"></i>
+                            </a>
+                            <a href="https://www.linkedin.com/in/pratyush-ghosh-b7a572327/" class="social-link">
+                                <i data-lucide="linkedin"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <div class="contact-form-wrapper" data-animate="right">
+                    <form class="contact-form" id="contactForm">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <input type="text" id="name" name="name" required placeholder="Full Name">
+                            
+                            </div>
+
+                            <div class="form-group">
+                                <input type="email" id="email" name="email" required placeholder="Email Address">
+                                
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <input type="text" id="subject" name="subject" required placeholder="Subject">
+                            
+                        </div>
+
+                        <div class="form-group">
+                            <textarea id="message" name="message" rows="6" required
+                                placeholder="Your Message"></textarea>
+                            
+                        </div>
+
+                        <button type="submit" class="submit-btn">
+                            <span>Send Message</span>
+                            <i data-lucide="send"></i>
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+        </div>
+    </section>
+
+    
+    <script src="script.js"></script>
+</body>
+
+</html>
